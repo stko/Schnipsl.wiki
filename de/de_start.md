@@ -1,7 +1,5 @@
 ![](asserts/schnipsl-logo.png)
 
-[[asserts/schnipsl-logo.png | width=100px | alt=Bridge]]
-
 # Schnipsl: Filme schauen leicht gemacht
 
 
@@ -18,26 +16,28 @@ Das Besondere liegt darin, dass alles, was man sich zum Anschauen ausgesucht hat
 Hier die Schlüssel- Features von Schnipsl:
 
 ## Jederzeit weiter Schauen
-Schnipsl behält jeden angefangenen Film, und man kann jederzeit einen Film stoppen, etwas anderes schauen und dann wieder beim ersten Film weiterkucken.
-
-## Ein Server für's ganze Haus
-Schnipsl selber läuft als Server z.B. auf einem Raspberry und kann alle Fernseher im Haus bedienen
-
-## Einfache Clients für jeden Fernseher
-Am jeweiligen Fernseher genügt ein Fire TV-Stick, ein Google-TV oder ein kleiner Rechner vorzugsweise mit Kodi, eingeschränkt auch Chromesticks. Die Clients sind reine Abspielgeräte ohne eigene Verwaltungsfunktionen, darum könnte man auch noch andere Abspieler einbinden
+Schnipsl behält jeden angefangenen Film, und man kann jederzeit einen Film stoppen, zwischendurch etwas anderes schauen und dann wieder beim ersten Film weiterkucken.
 
 ## Ein Programm für die ganze Familie
 Schnipsl kann mehrere Benutzer gleichzeitig, d.h. egal wo wer gerade was schauen will, Schnipsl kann liefern.
 
+## Ein Server für's ganze Haus
+Schnipsl selber läuft als Server z.B. auf einem Raspberry und kann alle Fernseher im Haus bedienen.
+
+## Einfache Clients für jeden Fernseher
+Am jeweiligen Fernseher genügt ein Fire TV-Stick, ein Google-TV oder ein kleiner Rechner vorzugsweise mit Kodi, eingeschränkt auch Chromesticks. Die Clients sind reine Abspielgeräte ohne eigene Verwaltungsfunktionen, darum könnte man auch noch andere Abspieler einbinden.
+
 ## Kein Suchen der Fernbedienung mehr
-Nimmt man CEC- fähige Kodi- Geräte als Clients, braucht man auch keine Fernbedienung mehr: Schnipsl schaltet den Fernseher an und aus und regelt die Lautstärke
+Nimmt man CEC- fähige Kodi- Geräte als Clients, braucht man auch keine Fernbedienung mehr: Schnipsl schaltet den Fernseher an und aus und regelt die Lautstärke.
 
 ## Keine App notwendig
-Schnipsl wird als Webseite bedient und läuft deswegen zuhause auf jedem Handy, Tablet oder Computer, ohne das man irgendwas installieren müßte. Einfach im Haus den Schnipsl- Link aufrufen und fertig.
+Schnipsl wird als Webseite bedient und läuft deswegen zuhause auf jedem Handy, Tablet oder Computer, ohne das man irgendwas installieren müßte. Einfach im Hausnetz den Schnipsl- Link aufrufen und fertig.
 
 Mehr Einzelheiten finden sich in den [Details](de_about)
 
 ![](asserts/de_schnipsl_screenshot.png)
+
+---
 
 ## Ich möchte einfach erstmal nur Fernsehen. Was muß ich tun?
 
