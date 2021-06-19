@@ -1,4 +1,4 @@
-Zuul Docs
+Schnipsl Docs
 
 [English](en_start)
 
