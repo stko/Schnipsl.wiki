@@ -1,6 +1,8 @@
-# Schnipsl: Filme schauen leicht gemacht
-
 ![](asserts/schnipsl-logo.png)
+
+[[asserts/schnipsl-logo.png | width=100px | alt=Bridge]]
+
+# Schnipsl: Filme schauen leicht gemacht
 
 
 Mit Schnipsl (benannt nach den englischen 'Movie Clips' bzw. der deutschen Verniedlichung 'Film Schnipsel') kann man einfach auf seinen Geräten aus verschiedenen Quellen im ganzen Haus Filme anschauen bzw. aufnehmen.
@@ -10,6 +12,8 @@ Darin unterscheidet sich Schnnipsl also erstmal nicht von vielen anderen Lösung
 Eher unbeabsichtigt ist auf dem Weg zur Einfachheit ein Bedienkonzept entstanden, was es so scheinbar noch nicht gab:
 
 Das Besondere liegt darin, dass alles, was man sich zum Anschauen ausgesucht hat, wie eine Videokassette zum Anschauen bereit liegt und man jederzeit zwischen den Kasetten wechseln kann und immer da weiterschaut, wo man das letzte Mal aufgehört hat, genau so, wie man es von Streaming- Anbietern her kennt, aber in Schnipsl halt quer durch alle Mediatheken, Livestreams und eigenen Aufnahmen, ohne das Programm oder auch nur die Ansicht wechseln zu müssen.
+
+![](asserts/home.png)
 
 Hier die Schlüssel- Features von Schnipsl:
 
