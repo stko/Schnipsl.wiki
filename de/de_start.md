@@ -13,7 +13,6 @@ Das Besondere liegt darin, dass alles, was man sich zum Anschauen ausgesucht hat
 
 ![](asserts/home.png)
 
-Hier die Schlüssel- Features von Schnipsl:
 
 ## Jederzeit weiter Schauen
 Schnipsl behält jeden angefangenen Film, und man kann jederzeit einen Film stoppen, zwischendurch etwas anderes schauen und dann wieder beim ersten Film weiterkucken.
